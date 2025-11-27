@@ -1,0 +1,158 @@
+# ==========================================
+# Enhanced Hacker GRUB Theme (Red/Pink/Cyan)
+# Resolution: 1920x1080
+# ==========================================
+
+# Global Properties
+title-text: ""
+desktop-image: "background.png"
+desktop-color: "#000000"
+
+# Font Configuration - Enhanced clarity
+terminal-font: "Ubuntu Mono Bold 28"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
+# ==========================================
+# Boot Menu Configuration
+# ==========================================
++ boot_menu {
+  # Positioning - Centered for better visibility
+  left = 20%
+  top = 35%
+  width = 60%
+  height = 45%
+  
+  # Font Settings - Larger, bolder for better readability
+  item_font = "Ubuntu Mono Bold 32"
+  item_color = "#00ffaa"              # Cyan/Green for normal items
+  selected_item_color = "#ff0055"     # Hot pink for selected item
+  
+  # Hover effect styling
+  selected_item_pixmap_style = "selection_*.png"
+  
+  # Icon settings
+  icon_width = 48
+  icon_height = 48
+  
+  # Spacing for better readability
+  item_height = 60
+  item_spacing = 20
+  item_padding = 15
+  
+  # Visual enhancements
+  scrollbar = true
+  scrollbar_width = 20
+  scrollbar_thumb = "scrollbar_thumb_*.png"
+}
+
+# ==========================================
+# Progress Bar (Timeout Indicator)
+# ==========================================
++ progress_bar {
+  id = "__timeout__"
+  
+  # Positioning
+  left = 20%
+  top = 85%
+  width = 60%
+  height = 20
+  
+  # Display settings
+  show_text = true
+  text = "Boot in %d seconds"
+  font = "Ubuntu Mono Bold 24"
+  text_color = "#ffffff"
+  
+  # Colors matching the hacker theme
+  fg_color = "#ff0055"        # Hot pink progress
+  bg_color = "#1a1a1a"        # Dark gray background
+  border_color = "#00ffaa"    # Cyan border
+  
+  # Visual effects
+  highlight_style = "progress_highlight_*.png"
+}
+
+# ==========================================
+# Label Configurations
+# ==========================================
+
+# Title Label (optional - can display system name)
++ label {
+  id = "title_label"
+  left = 50%-400
+  top = 15%
+  width = 800
+  height = 80
+  align = "center"
+  text = "▰▰▰ SYSTEM BOOT LOADER ▰▰▰"
+  font = "Ubuntu Mono Bold 42"
+  color = "#ff0055"
+}
+
+# Help text at bottom
++ label {
+  id = "help_label"
+  left = 5%
+  top = 95%
+  width = 90%
+  height = 40
+  align = "center"
+  text = "[↑↓] Navigate  [Enter] Boot  [E] Edit  [C] Command Line"
+  font = "Ubuntu Mono Regular 20"
+  color = "#00ffaa"
+}
+
+# ==========================================
+# Additional Visual Elements
+# ==========================================
+
+# Decorative corner brackets
++ label {
+  id = "corner_tl"
+  left = 15%
+  top = 30%
+  text = "╔"
+  font = "Ubuntu Mono Bold 48"
+  color = "#ff0055"
+}
+
++ label {
+  id = "corner_tr"
+  left = 80%
+  top = 30%
+  text = "╗"
+  font = "Ubuntu Mono Bold 48"
+  color = "#ff0055"
+}
+
++ label {
+  id = "corner_bl"
+  left = 15%
+  top = 82%
+  text = "╚"
+  font = "Ubuntu Mono Bold 48"
+  color = "#ff0055"
+}
+
++ label {
+  id = "corner_br"
+  left = 80%
+  top = 82%
+  text = "╝"
+  font = "Ubuntu Mono Bold 48"
+  color = "#ff0055"
+}
+
+# ==========================================
+# Color Palette Reference
+# ==========================================
+# Primary:   #ff0055 (Hot Pink)
+# Secondary: #00ffaa (Cyan/Green)
+# Text:      #ffffff (White)
+# Background:#000000 (Black)
+# Accents:   #1a1a1a (Dark Gray)
+# ==========================================
